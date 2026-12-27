@@ -1,7 +1,3 @@
-/* ==============================
-   GLOBAL STYLES
-============================== */
-
 * {
     box-sizing: border-box;
 }
@@ -119,11 +115,9 @@ a {
 .hero-shade {
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        90deg,
-        rgba(13,21,19,.78),
-        rgba(13,21,19,.15)
-    );
+    background: linear-gradient(90deg,
+            rgba(13, 21, 19, .78),
+            rgba(13, 21, 19, .15));
 }
 
 .hero-content {
@@ -145,14 +139,14 @@ a {
 }
 
 .hero h1 {
-    font: 500 clamp(58px,7.4vw,100px)/1.05 Manrope,sans-serif;
+    font: 500 clamp(58px, 7.4vw, 100px)/1.05 Manrope, sans-serif;
     letter-spacing: -.065em;
     margin: 0 0 22px;
 }
 
 .hero h1 em,
 h2 em {
-    font-family: Georgia,serif;
+    font-family: Georgia, serif;
     font-weight: 400;
 }
 
@@ -204,13 +198,13 @@ h2 em {
 .intro h2,
 .section-heading h2,
 .clients h2 {
-    font: 500 clamp(36px,4.6vw,59px)/1.08 Manrope,sans-serif;
+    font: 500 clamp(36px, 4.6vw, 59px)/1.08 Manrope, sans-serif;
     letter-spacing: -.055em;
     margin: 0;
 }
 
 .intro-text,
-.section-heading > p {
+.section-heading>p {
     font-size: 14px;
     line-height: 1.95;
     color: #777b73;
@@ -235,7 +229,7 @@ h2 em {
     margin-bottom: 55px;
 }
 
-.section-heading > p {
+.section-heading>p {
     max-width: 340px;
     margin: 0 0 5px;
 }
@@ -271,7 +265,7 @@ h2 em {
     color: #777b73;
 }
 
-.service-row > a {
+.service-row>a {
     font-size: 11px;
     font-weight: 700;
     padding-top: 7px;
@@ -301,11 +295,11 @@ h2 em {
 
 .team-heading h2 {
     margin: 0;
-    font: 600 clamp(27px,3vw,38px)/1.2 Manrope,sans-serif;
+    font: 600 clamp(27px, 3vw, 38px)/1.2 Manrope, sans-serif;
     letter-spacing: .015em;
 }
 
-.team-heading > p:last-child {
+.team-heading>p:last-child {
     font-size: 14px;
     color: #d8dfeb;
     margin: 12px 0 0;
@@ -316,7 +310,7 @@ h2 em {
     max-width: 1210px;
     margin: 40px auto 0;
     display: grid;
-    grid-template-columns: repeat(4,minmax(0,1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 22px;
 }
 
@@ -350,7 +344,7 @@ h2 em {
 }
 
 .team-card-copy h3 {
-    font: 500 17px/1.35 "DM Sans",sans-serif;
+    font: 500 17px/1.35 "DM Sans", sans-serif;
     margin: 0 0 12px;
     color: #222;
 }
@@ -386,6 +380,7 @@ h2 em {
     min-height: 520px;
     background: url("https://static.wixstatic.com/media/fe54e6_6b96577ba499461fabb9913e5644ff3a~mv2.webp/v1/fill/w_980,h_980,al_c,q_85/fe54e6_6b96577ba499461fabb9913e5644ff3a~mv2.webp") center/cover;
 }
+
 .story {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -455,7 +450,7 @@ h2 em {
 
 .client-list {
     display: grid;
-    grid-template-columns: repeat(6,1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 20px;
     border-top: 1px solid #d1d0c8;
     border-bottom: 1px solid #d1d0c8;
@@ -469,77 +464,245 @@ h2 em {
 
 
 /* ==============================
-   CONTACT
+   CONTACT PAGE
 ============================== */
 
-.contact {
-    background: #28332e;
-    color: #f5f2eb;
-    padding: 95px 9%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10%;
+.contact-page {
+    background: #f4f2ed;
+    color: #202522;
 }
 
-.contact h2 {
-    font: 500 clamp(42px,5vw,65px)/1.08 Manrope;
-    letter-spacing: -.06em;
-    margin: 0 0 25px;
+.contact-hero {
+    padding: 100px 9% 55px;
+    text-align: center;
 }
 
-.contact > div > p:not(.eyebrow) {
-    font-size: 13px;
-    line-height: 1.9;
-    color: #c1c6be;
-    max-width: 470px;
-    margin-bottom: 30px;
+.contact-intro {
+    max-width: 780px;
+    margin: 0 auto;
 }
 
-.contact form {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
+.contact-intro .eyebrow {
+    margin-bottom: 20px;
 }
 
-.contact label {
-    font-size: 10px;
-    letter-spacing: .08em;
-    color: #c1c6be;
+.contact-intro h2 {
+    margin: 0 0 20px;
+    font: 600 clamp(35px, 4.5vw, 58px)/1.12 Manrope, sans-serif;
+    letter-spacing: -.055em;
 }
 
-.contact label:nth-child(4) {
-    grid-column: 1/-1;
-}
-
-.contact input,
-.contact textarea {
+.contact-intro h2 span {
     display: block;
-    width: 100%;
-    margin-top: 10px;
-    background: transparent;
-    border: 0;
-    border-bottom: 1px solid #647069;
-    padding: 13px 0;
-    color: white;
-    font: 13px "DM Sans";
-    outline: none;
+    margin-top: 9px;
+    color: #9a8057;
+    font: 400 clamp(19px, 2.2vw, 26px)/1.35 "DM Sans", sans-serif;
+    letter-spacing: 0;
 }
 
-.contact textarea {
-    resize: vertical;
+.contact-lead {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #777b73;
+    font-size: 14px;
+    line-height: 1.9;
 }
 
-.contact form button {
-    justify-self: start;
+.contact-details {
+    width: 86%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
 }
 
-.form-note {
-    font-size: 10px;
-    color: #aab3aa;
-    grid-column: 1/-1;
+.contact-detail-card {
+    min-height: 0;
+    padding: 25px 28px;
+    background: #eae8e0;
+    border: 1px solid #dedbd1;
+    transition: border-color .25s ease, transform .25s ease;
+}
+
+.contact-detail-card:hover {
+    border-color: #9a8057;
+    transform: translateY(-3px);
+}
+
+.contact-detail-icon {
+    display: block;
+    margin-bottom: 13px;
+    color: #9a8057;
+    font-size: 20px;
+}
+
+.contact-detail-card h3 {
+    margin: 0 0 11px;
+    color: #9a8057;
+    font: 700 11px "DM Sans", sans-serif;
+    letter-spacing: .15em;
+}
+
+.contact-detail-card p,
+.contact-detail-card a {
+    display: block;
+    margin: 0 0 7px;
+    color: #62675f;
+    font-size: 13px;
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+}
+
+.contact-detail-card a {
+    color: #202522;
+    font-weight: 600;
+}
+
+.contact-detail-card a:hover {
+    color: #9a8057;
+}
+
+.project-consultation {
+    margin-top: 85px;
+    padding: 65px 9%;
+    background: #0b1f3a;
+    color: #f4f2ed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+}
+
+.consultation-copy {
+    max-width: 610px;
+}
+
+.consultation-copy .eyebrow {
+    color: #d4c4a6;
+    margin-bottom: 17px;
+}
+
+.consultation-copy h2 {
+    margin: 0 0 17px;
+    font: 500 clamp(32px, 4vw, 48px)/1.12 Manrope, sans-serif;
+    letter-spacing: -.05em;
+}
+
+.consultation-copy>p:last-child {
+    max-width: 510px;
+    margin: 0;
+    color: #c5ccd5;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.consultation-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    min-width: 235px;
+}
+
+.consultation-primary,
+.consultation-secondary {
+    min-height: 52px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .25s ease;
+}
+
+.consultation-primary {
+    background: #9a8057;
+    color: #fff;
+}
+
+.consultation-primary:hover {
+    background: #b19a73;
+}
+
+.consultation-secondary {
+    border: 1px solid #647080;
+    color: #fff;
+}
+
+.consultation-secondary:hover {
+    border-color: #d4c4a6;
+    color: #d4c4a6;
+}
+
+.contact-comparison {
+    padding: 105px 9% 115px;
+}
+
+.comparison-heading {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.comparison-heading h2 {
+    margin: 0;
+    font: 500 clamp(35px, 4.5vw, 56px)/1.1 Manrope, sans-serif;
+    letter-spacing: -.055em;
+}
+
+.comparison-heading h2 em {
+    color: #9a8057;
+}
+
+.comparison-columns {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #d8d5ca;
+}
+
+.comparison-column {
+    padding: 38px 40px;
+}
+
+.comparison-column+.comparison-column {
+    border-left: 1px solid #d8d5ca;
+    background: #eae8e0;
+}
+
+.comparison-column h3 {
+    margin: 0 0 25px;
+    font: 600 20px Manrope, sans-serif;
+}
+
+.comparison-column ul {
+    list-style: none;
+    padding: 0;
     margin: 0;
 }
 
+.comparison-column li {
+    position: relative;
+    padding: 0 0 18px 25px;
+    color: #686d65;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.comparison-column li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: #9a8057;
+    font-weight: 700;
+}
+
+.comparison-featured h3 {
+    color: #8a7049;
+}
 
 /* ==============================
    FOOTER
@@ -642,12 +805,12 @@ h2 em {
         flex-direction: column;
     }
 
-    .section-heading > p {
+    .section-heading>p {
         margin: 0;
     }
 
     .team-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         max-width: 650px;
     }
 
@@ -660,12 +823,21 @@ h2 em {
     }
 
     .client-list {
-        grid-template-columns: repeat(3,1fr);
+        grid-template-columns: repeat(3, 1fr);
     }
 
-    .contact {
+    .contact-details {
+        width: 88%;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .project-consultation {
+        padding: 55px 7%;
+    }
+
+    .contact-comparison {
         padding: 75px 7%;
-        gap: 45px;
     }
 
 }
@@ -711,12 +883,12 @@ h2 em {
         gap: 15px;
     }
 
-    .service-row > a {
+    .service-row>a {
         grid-column: 2;
     }
 
     .team-grid {
-        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
         width: 100%;
     }
@@ -742,21 +914,10 @@ h2 em {
     }
 
     .client-list {
-        grid-template-columns: repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .contact {
-        grid-template-columns: 1fr;
-        padding: 65px 6%;
-    }
 
-    .contact form {
-        grid-template-columns: 1fr;
-    }
-
-    .contact label:nth-child(4) {
-        grid-column: auto;
-    }
 
     .footer {
         padding: 45px 6% 22px;
@@ -777,6 +938,7 @@ h2 em {
     }
 
 }
+
 .footer-social {
     padding: 45px 0 120px;
 }
@@ -835,4 +997,293 @@ h2 em {
     background: #d4b44b;
     color: #0b1f3a;
     transform: translateY(-4px);
+}
+
+
+@media(max-width:560px) {
+    .contact-hero {
+        padding: 70px 6% 38px;
+    }
+
+    .contact-details {
+        width: 90%;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .contact-detail-card {
+        min-height: 0;
+        padding: 22px;
+    }
+
+    .project-consultation {
+        margin-top: 60px;
+        padding: 48px 6%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .consultation-actions {
+        min-width: 0;
+    }
+
+    .contact-comparison {
+        padding: 70px 6%;
+    }
+
+    .comparison-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .comparison-column {
+        padding: 28px 24px;
+    }
+
+    .comparison-column+.comparison-column {
+        border-left: 0;
+        border-top: 1px solid #d8d5ca;
+    }
+}
+
+
+/* CONTACT PAGE — styled to match the Wix reference */
+.contact-page {
+    background: #102440;
+    color: #f4f5f7;
+}
+
+.contact-backdrop {
+    position: relative;
+    padding: 75px 5% 80px;
+    background: linear-gradient(90deg, rgba(10, 29, 54, .96), rgba(10, 29, 54, .88)), url("https://static.wixstatic.com/media/fe54e6_a2fb5a0979a941359d88b4e9668856e1~mv2.webp/v1/fill/w_1920,h_1080,al_c,q_85/fe54e6_a2fb5a0979a941359d88b4e9668856e1~mv2.webp") center/cover fixed;
+}
+
+.contact-intro {
+    max-width: 1240px;
+    margin: 0 auto 25px;
+    text-align: left;
+}
+
+.contact-intro .eyebrow {
+    color: #d4b44b;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: .12em;
+    margin: 0 0 20px;
+}
+
+.contact-intro h2 {
+    max-width: 1200px;
+    margin: 0 0 20px;
+    color: #f7f7f8;
+    font: 600 clamp(34px, 4.2vw, 54px)/1.13 Georgia, serif;
+    letter-spacing: -.025em;
+}
+
+.contact-intro h2 span {
+    display: inline;
+}
+
+.contact-lead {
+    max-width: 720px;
+    margin: 0;
+    color: #d2dbe5;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.contact-gold-line {
+    display: block;
+    width: 103px;
+    height: 2px;
+    margin-top: 26px;
+    background: #d4b44b;
+}
+
+.contact-details {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.contact-detail-row {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    align-items: start;
+    padding: 25px 30px;
+    min-height: 112px;
+    background: rgba(13, 34, 64, .92);
+    border-top: 1px solid #c6a83d;
+}
+
+.contact-detail-row:last-child {
+    border-bottom: 1px solid #c6a83d;
+}
+
+.contact-detail-icon {
+    display: block;
+    margin: 3px 0 0;
+    color: #d4b44b;
+    font-size: 20px;
+}
+
+.contact-detail-content h3 {
+    margin: 0 0 10px;
+    color: #d4b44b;
+    font: 800 13px "DM Sans", sans-serif;
+    letter-spacing: .12em;
+}
+
+.contact-detail-content p,
+.contact-detail-content a {
+    margin: 0;
+    color: #e6ebf1;
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.contact-detail-content a:hover {
+    color: #e0c45b;
+}
+
+.contact-people {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+}
+
+.contact-people p {
+    min-width: 230px;
+}
+
+.contact-people a {
+    display: inline-block;
+    font-weight: 600;
+}
+
+.project-consultation {
+    display: block;
+    margin: 0;
+    padding: 35px 2% 40px;
+    background: #fff;
+    color: #102440;
+}
+
+.consultation-copy {
+    max-width: 1240px;
+    margin: 0 auto 24px;
+}
+
+.consultation-copy h2 {
+    margin: 0 0 18px;
+    color: #102440;
+    font: 700 clamp(30px, 3vw, 38px)/1.2 Manrope, sans-serif;
+    letter-spacing: -.035em;
+}
+
+.consultation-copy>p:last-child {
+    max-width: none;
+    margin: 0;
+    color: #777d86;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.contact-map {
+    width: 100%;
+    max-width: 1240px;
+    height: 340px;
+    margin: 0 auto 26px;
+    overflow: hidden;
+    background: #e5e7eb;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    filter: grayscale(1);
+}
+
+.consultation-actions {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.consultation-primary,
+.consultation-secondary {
+    min-width: 210px;
+    min-height: 50px;
+    justify-content: center;
+    padding: 15px 22px;
+}
+
+.consultation-secondary {
+    border-color: #102440;
+    color: #102440;
+}
+
+.consultation-secondary:hover {
+    border-color: #c6a83d;
+    color: #9a7d22;
+}
+
+@media (max-width: 700px) {
+    .contact-backdrop {
+        padding: 58px 6% 60px;
+        background-attachment: scroll;
+    }
+
+    .contact-intro h2 {
+        font-size: 36px;
+    }
+
+    .contact-lead {
+        font-size: 15px;
+    }
+
+    .contact-detail-row {
+        grid-template-columns: 35px 1fr;
+        padding: 22px 16px;
+    }
+
+    .contact-people {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-people p {
+        min-width: 0;
+    }
+
+    .contact-detail-content p,
+    .contact-detail-content a {
+        font-size: 14px;
+    }
+
+    .project-consultation {
+        padding: 32px 6%;
+    }
+
+    .contact-map {
+        height: 270px;
+    }
+
+    .consultation-actions {
+        flex-direction: column;
+    }
+
+    .consultation-primary,
+    .consultation-secondary {
+        width: 100%;
+    }
 }
